@@ -1,4 +1,4 @@
-Win OS interface is built using **components**. Most of these is ported from Snap! version. [Image](#Image) object is first object created in JS version.
+Win OS interface is built using **components**. Most of these is ported from Snap! version. [Image](#image) object is first object created in JS version.
 
 # Design
 These object are used to create layout of User Interface.
@@ -25,7 +25,7 @@ function createImage(position, image);
 ```javascript
 function createText(position, text, size, color);
 ```
-* `position` - look at [Image](#Image) section.
+* `position` - look at [Image](#image) section.
 * `text` - text to display
 * `size` - size of the text in pixels
 * `color` - color of text
@@ -40,7 +40,7 @@ function createClickable(bounds, action, box);
 ```
 * `bounds` - when mouse is clicked on this field, it runs an action
 * `action` - action to run when mouse clicked
-* `box` - is a object to display the bounds (it can be simple [empty](#Empty) object).
+* `box` - is a object to display the bounds (it can be simple [empty](#empty) object).
 
 ## State
 `$STATE` object is object that can hold some states to switch later.
@@ -61,4 +61,4 @@ function createDummy(children);
 * `children` - sub-objects
 
 ## Empty
-`$EMPTY` is placeholder that defines as nothing used in eg. [`$STATE`](#State) as empty state & [`$CLICKABLE`]($Clickable) as `box` object.
+`$EMPTY` is placeholder that defines as nothing used in eg. [`$STATE`](#state) as empty state & [`$CLICKABLE`]($clickable) as `box` object.
