@@ -61,4 +61,4 @@ function createDummy(children);
 * `children` - sub-objects
 
 ## Empty
-`$EMPTY` is placeholder that defines as nothing used in eg. [`$STATE`](#state) as empty state & [`$CLICKABLE`]($clickable) as `box` object.
+`$EMPTY` is placeholder that defines as nothing used in eg. [`$STATE`](#state) as empty state & [`$CLICKABLE`](#clickable) as `box` object.
