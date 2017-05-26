@@ -1,4 +1,4 @@
-Win OS interface is built using **components**. Most of these is ported from Snap! version. [Image](#image) object is first object created in JS version.
+Win WS interface is built using **components**. Most of these is ported from Snap! version. [Image](#image) object is first object created in JS version.
 
 # Design
 These object are used to create layout of User Interface.
