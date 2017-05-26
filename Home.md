@@ -1,1 +1,1 @@
-Welcome to the Win OS wiki!
+Welcome to the Win WS wiki!
